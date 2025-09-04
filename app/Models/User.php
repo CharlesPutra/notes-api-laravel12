@@ -45,4 +45,8 @@ class User extends Authenticatable
             'password' => 'hashed',
         ];
     }
+
+    public function note() {
+        return $this->hasMany(Note::class, 'user_id');
+    }
 }
